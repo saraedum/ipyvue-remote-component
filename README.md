@@ -1,3 +1,6 @@
+⚠️ This package is not functional anymore with recent versions of JupyterLab and Vue.js. It would need substantial upgrades. Since I don't have a use for this package at the moment myself, I won't be doing any updates anymore. ⚠️
+
+
 ipyvue-remote-component
 =======================
 
